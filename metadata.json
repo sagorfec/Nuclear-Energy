@@ -1,0 +1,6 @@
+{
+  "description": "Synthetic physics-consistent nuclear EDF benchmark dataset",
+  "seed": 42,
+  "license": "CC-BY-4.0",
+  "intended_use": "Benchmarking and method validation only"
+}
